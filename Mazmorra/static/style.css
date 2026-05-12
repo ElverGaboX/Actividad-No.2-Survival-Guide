@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 0;
+}
+
+/* PANEL */
+.panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 25px;
+    border: 2px solid gold;
+    z-index: 20;
+    text-align: center;
+}
+
+.oculto {
+    display: none;
+}
+
+/* BOTÓN CENTRAL */
+.btn-centro {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background: black;
+    color: gold;
+    border: 2px solid gold;
+    z-index: 20;
+}
+
+/* BOTÓN */
+.btn-avanzar {
+    margin-top: 20px;
+    padding: 15px;
+    background: black;
+    color: gold;
+    border: 2px solid gold;
+}
+
+/* OPCIONES */
+.opcion {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+    background: black;
+    color: gold;
+    border: 2px solid gold;
+}
+
+/* ZONAS INVISIBLES */
+.zona {
+    position: absolute;
+    height: 8%;
+    z-index: 15;
+}
+
+/* POSICIONES */
+#zona-reglas { top:6%; left:6%; width:18%; }
+#zona-notas { top:6%; left:28%; width:18%; }
+#zona-skills { top:6%; left:50%; width:18%; }
+#zona-tiempo { top:6%; left:72%; width:18%; }

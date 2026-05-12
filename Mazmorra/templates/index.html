@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Aventura</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- FONDO -->
+    <img src="{{ url_for('static', filename='fondo.png') }}" class="fondo">
+
+    <!-- BOTÓN INICIO (DEBAJO DE LA ESFERA) -->
+    <button id="startBtn" class="btn-centro">
+        Iniciar Aventura Cardenal
+    </button>
+
+    <!-- PANEL INTRO -->
+    <div id="introPanel" class="panel oculto">
+        <p>{{ texto }}</p>
+
+        <a href="/juego">
+            <button class="btn-avanzar">Estoy de acuerdo</button>
+        </a>
+    </div>
+
+</div>
+
+<script>
+document.getElementById("startBtn").onclick = () => {
+    document.getElementById("startBtn").style.display = "none";
+    document.getElementById("introPanel").classList.remove("oculto");
+};
+</script>
+
+</body>
+</html>
